@@ -1,0 +1,5 @@
+# Preserve the Kotlin/Compose API when building the release AAR.
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep,allowoptimization public class com.jet.bookpage.BookPagerKt { public *; }
+-keep,allowoptimization public class com.jet.bookpage.BookPagerStateKt { public *; }
+-keep,allowoptimization public class com.jet.bookpage.BookPagerState { public *; }

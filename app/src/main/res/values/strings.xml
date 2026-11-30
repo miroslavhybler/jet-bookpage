@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Understory</string>
+    <string name="guide_name">Woodland field guide</string>
+    <string name="turn_hint">Drag to turn</string>
+    <string name="previous_plate">Previous page</string>
+    <string name="next_plate">Next page</string>
+    <string name="page_position">Page %1$d of %2$d</string>
+    <string name="bookmark_page">Bookmark page</string>
+    <string name="fern_group">FERNS</string>
+    <string name="fern_title">Lady fern</string>
+    <string name="fern_latin">Athyrium filix-femina</string>
+    <string name="fern_description">A curled fiddlehead beside a spreading, finely divided green fern frond.</string>
+    <string name="fern_notes">Look along a shaded streambank. From a single crown, the fronds reach out in soft arches. Each one begins as a tight coil that slowly opens in spring.</string>
+    <string name="fungus_group">FUNGI</string>
+    <string name="fungus_title">Chanterelle</string>
+    <string name="fungus_latin">Cantharellus cibarius</string>
+    <string name="fungus_description">Two golden mushrooms with rippled caps and ridges running down their stems.</string>
+    <string name="fungus_notes">Beneath the wavy rim of the cap, forked ridges run down the stem. On a dim woodland floor, the folds catch the light like little pleats of gold.</string>
+    <string name="pine_group">CONIFERS</string>
+    <string name="pine_title">Scots pine</string>
+    <string name="pine_latin">Pinus sylvestris</string>
+    <string name="pine_description">A pine branch with open brown cones and slender needles in pairs.</string>
+    <string name="pine_notes">Follow a twig to its tip and look for pairs of blue-green needles. On a dry afternoon the woody scales of a ripe cone spread apart to release the winged seeds.</string>
+</resources>
